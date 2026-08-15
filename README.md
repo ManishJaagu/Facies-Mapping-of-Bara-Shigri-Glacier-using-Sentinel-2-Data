@@ -1,0 +1,1 @@
+# Facies-Mapping-of-Bara-Shigri-Glacier-using-Sentinel-2-Data
